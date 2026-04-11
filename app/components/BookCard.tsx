@@ -9,20 +9,25 @@ import { toggleFavorite } from "../store/slices/favoritesSlice";
 interface Book {
   id: string;
   volumeInfo: {
-    title?: string;
+    title: string;
     authors?: string[];
     imageLinks?: {
       thumbnail?: string;
     };
+    publisher?: string;     // أضف هذه الحقول
+    description?: string;
+    pageCount?: number;
+    previewLink?: string;
+    categories?: string[];
   };
 }
+
 
 export default function BookCard({ book }: { book: Book }) {
   const dispatch = useAppDispatch();
   const favorites = useAppSelector((state) => state.favorites);
 
   const isFav = favorites.list.some((b) => b.id === book.id);
-
   return (
     <div className="bg-white rounded-xl shadow hover:scale-105 transition p-2">
       

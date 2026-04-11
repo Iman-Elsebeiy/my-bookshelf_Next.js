@@ -31,7 +31,7 @@ export const getBooks = createAsyncThunk<Book[], string>(
     `./book.json`
     );
     const data = await res.json();
-    console.log(data);
+    // console.log(data);
     
  const allBooks: Book[] = data.items || [];
 
