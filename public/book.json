@@ -1,0 +1,692 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1000000,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "HyvgAAAAMAAJ",
+      "etag": "5092gaVy71M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HyvgAAAAMAAJ",
+      "volumeInfo": {
+        "title": "المنحة الالاهية في الرد على مزاعم الطائفة الوهابية",
+        "authors": [
+          "اسكندراني، عبد القادر بن محمد سليم الكلاني"
+        ],
+        "publishedDate": "1929",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PRNC:32101077792313"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 40,
+        "printType": "BOOK",
+        "categories": [
+          "Wahhābīyah"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HyvgAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HyvgAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=HyvgAAAAMAAJ&pg=PA2&dq=react&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=HyvgAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=HyvgAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=HyvgAAAAMAAJ&rdid=book-HyvgAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.eg/books/download/%D8%A7%D9%84%D9%85%D9%86%D8%AD%D8%A9_%D8%A7%D9%84%D8%A7%D9%84%D8%A7%D9%87%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84.epub?id=HyvgAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HyvgAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eالرد\u003c/b\u003e على مزاعم الوهابية بينت فيها مـــا اتخذه بن عبد الوهاب مؤسس مذهب الوهابية وحزبه مدة للطعن على كل من خالف مذهبهم وذريعة لانكار ما انفقت عليه كلمة المحققين من العلماء والعارفين الذين نور الله تعالى بصائرهم وشرح بالايمان صدورهم مستمطر&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "G8S_sQRJ6TUC",
+      "etag": "6/YlSKSfdi4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/G8S_sQRJ6TUC",
+      "volumeInfo": {
+        "title": "Alkali-aggregate Reaction in Concrete Roads and Bridges",
+        "authors": [
+          "Graham West"
+        ],
+        "publisher": "Thomas Telford",
+        "publishedDate": "1996",
+        "description": "This book provides a sound understanding of the alkali-aggregate reaction and how it affects the design, construction and maintenance of concrete roads and bridges. It draws on examples from the UK and around the world to relate experience of damage caused by this reaction and how the problems have been investigated and treated.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0727720694"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780727720696"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 182,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.7.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=G8S_sQRJ6TUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=G8S_sQRJ6TUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=G8S_sQRJ6TUC&pg=PA12&dq=react&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=G8S_sQRJ6TUC&dq=react&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Alkali_aggregate_Reaction_in_Concrete_Ro.html?hl=&id=G8S_sQRJ6TUC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Alkali_aggregate_Reaction_in_Concrete_Ro-sample-pdf.acsm?id=G8S_sQRJ6TUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=G8S_sQRJ6TUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ereaction\u003c/b\u003e The alkali - carbonate \u003cb\u003ereaction\u003c/b\u003e occurs in concrete when alkalis from the cement , or from an external source , \u003cb\u003ereact\u003c/b\u003e with certain dolomitic lime- stones containing clay . The alkalis \u003cb\u003ereact\u003c/b\u003e with the mineral dolomite ( CaMg ( CO3 )&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DjJEAQAAMAAJ",
+      "etag": "OGD7MzZlYlQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DjJEAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Chemical Abstracts",
+        "subtitle": "Patent index",
+        "publishedDate": "1920",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UIUC:30112028026836"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 1258,
+        "printType": "BOOK",
+        "categories": [
+          "Chemistry"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DjJEAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DjJEAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=DjJEAQAAMAAJ&pg=PA538&dq=react&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=DjJEAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=DjJEAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=DjJEAQAAMAAJ&rdid=book-DjJEAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.eg/books/download/Chemical_Abstracts.epub?id=DjJEAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DjJEAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ereaction\u003c/b\u003e . III . Phosphinemethylene derivatives and phosphinimines . Ibid 635-46 . PhN , and its derivs . \u003cb\u003ereact\u003c/b\u003e violently with phosphines as follows : PhN : N : N + Ph3N → PhN : NN : PPh PhN : - PPh3 . PCl3 and PhPCl , do not \u003cb\u003ereact\u003c/b\u003e in&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cmqxq5nwKFsC",
+      "etag": "NPE3V0URdG0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cmqxq5nwKFsC",
+      "volumeInfo": {
+        "title": "كتاب مرهم العلل المعضلة فى دفع الشبه و الرد على المعتزلة بالبراهين و الادلة المفصلة مختوما بعقيدة اهل السنة المفضلة و ذكر مذاهب الفرق الاثنين و السبعين المخالفين للسنة و المبتدعين",
+        "authors": [
+          "“ال”يافعي، عبد الله بن اسعد،",
+          "عبد الله بن أسعد اليافعي"
+        ],
+        "publishedDate": "1910",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "NLI:1797205-10"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 118,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cmqxq5nwKFsC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cmqxq5nwKFsC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=cmqxq5nwKFsC&pg=RA1-PA24&dq=react&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cmqxq5nwKFsC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cmqxq5nwKFsC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=cmqxq5nwKFsC&rdid=book-cmqxq5nwKFsC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.eg/books/download/%D9%83%D8%AA%D8%A7%D8%A8_%D9%85%D8%B1%D9%87%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%84_%D8%A7%D9%84%D9%85%D8%B9%D8%B6.epub?id=cmqxq5nwKFsC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cmqxq5nwKFsC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eالرد\u003c/b\u003e على المعتزلة ( هكذا قال ضجع بتشديد • الجيم بعد الضاد المعجمة ) وفسر ذلك بانه تكلم بكلام لا يفهم وهذا التفسير 3 60 الذي ذكره لا يشهد له من جهة اللغة وضع ولا من جهة الاصطلاح سمع ولكن لهذه اللفظة معنى صحيح وان لم يذهب فهمه اليه وهي&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "44Vm0iUu6CgC",
+      "etag": "6Mfc8UalbJQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/44Vm0iUu6CgC",
+      "volumeInfo": {
+        "title": "الفجر الصادق في الرد على منكري التوسل والكرامات والخوارق",
+        "authors": [
+          "الزهاوي، جميل صدقي،"
+        ],
+        "publishedDate": "1905",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "NLI:3924296-10"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "categories": [
+          "Wahhābīyah"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=44Vm0iUu6CgC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=44Vm0iUu6CgC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=44Vm0iUu6CgC&pg=PA30&dq=react&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=44Vm0iUu6CgC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=44Vm0iUu6CgC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=44Vm0iUu6CgC&rdid=book-44Vm0iUu6CgC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.eg/books/download/%D8%A7%D9%84%D9%81%D8%AC%D8%B1_%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D9%82_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9.epub?id=44Vm0iUu6CgC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=44Vm0iUu6CgC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9o7bEAAAQBAJ",
+      "etag": "5Fd+E1rGycU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9o7bEAAAQBAJ",
+      "volumeInfo": {
+        "title": "الرد على الجهمية والزنادقة",
+        "authors": [
+          "أحمد بن حنبل"
+        ],
+        "publisher": "Rufoof",
+        "publishedDate": "1900",
+        "description": "الرد على الجهمية والزنادقة فيما شكوا فيه من متشابه القرآن وتأولوه على غير تأويله الرد على الجهمية والزنادقة فيما شكوا فيه من متشابه القرآن وتأولوه على غير تأويله الرد على الجهمية والزنادقة فيما شكوا فيه من متشابه القرآن وتأولوه على غير تأويله",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786374697596"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6374697596"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9o7bEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9o7bEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=9o7bEAAAQBAJ&pg=PT21&dq=react&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=9o7bEAAAQBAJ&dq=react&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%AC%D9%87%D9%85%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%B2.html?hl=&id=9o7bEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9o7bEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eالرد\u003c/b\u003e نسخة د . عميرة ص 114 ، 115 . وكذا في 175/2 يقابل في \u003cb\u003eالرد\u003c/b\u003e نسخة د . عميرة ص 133 ، 134 . وكذا في 179/2 يقابل في \u003cb\u003eالرد\u003c/b\u003e نسخة د . عميرة ص 110 . وكذا في 183/2 يقابل في \u003cb\u003eالرد\u003c/b\u003e نسخة د . عميرة ص 120 . وكذا في 195/2 يقابل في \u003cb\u003eالرد\u003c/b\u003e نسخة د&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oyJbAAAAYAAJ",
+      "etag": "520pVT7Pgi0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oyJbAAAAYAAJ",
+      "volumeInfo": {
+        "title": "كتاب الدليل الكافي في الرد على الوهابي",
+        "authors": [
+          "شيبقلوا، مصباح بن احمد"
+        ],
+        "publishedDate": "1923",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PRNC:32101081978395"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 42,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oyJbAAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oyJbAAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=oyJbAAAAYAAJ&pg=PA2&dq=react&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=oyJbAAAAYAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=oyJbAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=oyJbAAAAYAAJ&rdid=book-oyJbAAAAYAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.eg/books/download/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84_%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A_%D9%81%D9%8A.epub?id=oyJbAAAAYAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oyJbAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... الذين هم الله يجحدون ، وسميته : الدليل الكافي في \u003cb\u003eالرد\u003c/b\u003e على الوهابي ، جعله الله خالصاً لوجهه الكريم وموجبا للفوز بجنات النعيم انه على ما يشاء قدير بآيات • 328 1923 PRINCETON UNIVERSITY LIBRARY PAIR 32101 020748446 H = اعلم ان = ۲ = ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PbEFEQAAQBAJ",
+      "etag": "69g6vVlzCrY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PbEFEQAAQBAJ",
+      "volumeInfo": {
+        "title": "فن الصمت وذكاء الرد",
+        "subtitle": "فن الصمت وتغذية العقل بذكاء الرد",
+        "authors": [
+          "obada alnakib "
+        ],
+        "publisher": "obada_n_k",
+        "description": "\"فن الصمت وذكاء الرد\" هو كتاب يستكشف الفن المتقن للصمت والتفكير العميق قبل الرد في المواقف المختلفة. يقدم الكتاب استراتيجيات وأساليب للتواصل الفعّال، حيث يعتبر الصمت أحد الأدوات القوية في التواصل، بالإضافة إلى ذلك، يسلط الضوء على أهمية الردود الذكية والمؤثرة في التفاعلات اليومية. يحتوي هذا الكتاب على ملخصات لإتقان فن الصمت وذكاء الرد ونصائح توجيهية وغذائية - الكاتب : obada alnakib - حقوق الطبع : obada_n_k - عدد الصفحات الكاملة : 34",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 34,
+        "printType": "BOOK",
+        "categories": [
+          "Antiques & Collectibles"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.0.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PbEFEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PbEFEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=PbEFEQAAQBAJ&pg=PA3&dq=react&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=PbEFEQAAQBAJ&dq=react&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%D9%81%D9%86_%D8%A7%D9%84%D8%B5%D9%85%D8%AA_%D9%88%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%AF.html?hl=&id=PbEFEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/%D9%81%D9%86_%D8%A7%D9%84%D8%B5%D9%85%D8%AA_%D9%88%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%AF-sample-pdf.acsm?id=PbEFEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PbEFEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eالرد\u003c/b\u003e أو التحليل المسبق . يهدف الاستماع بانتباه إلى فهم أعمق لما يقوله الآخر وما يعبر عنه من مشاعر واحتياجات . وبتطبيق هذه المهارة بشكل فعّال ، يمكن تحسين جودة التواصل وبناء علاقات أقوى وأكثر احتراماً . .2 تأمل قبل \u003cb\u003eالرد\u003c/b\u003e : لا تستعجل في \u003cb\u003eالرد\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8EfgAAAAMAAJ",
+      "etag": "u2uNfLmB+go",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8EfgAAAAMAAJ",
+      "volumeInfo": {
+        "title": "النفحة الزكية في الرد على شبهة الفرقة الوهابية",
+        "authors": [
+          "اسكندراني، عبد القادر بن محمد سليم الكلاني"
+        ],
+        "publishedDate": "1922",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PRNC:32101076412103"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 40,
+        "printType": "BOOK",
+        "categories": [
+          "Wahhābīyah"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8EfgAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8EfgAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=8EfgAAAAMAAJ&pg=PP3&dq=react&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8EfgAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8EfgAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=8EfgAAAAMAAJ&rdid=book-8EfgAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.eg/books/download/%D8%A7%D9%84%D9%86%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B2%D9%83%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF.epub?id=8EfgAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8EfgAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eالرد\u003c/b\u003e على شبه الفرقة الوهابية المؤلفها احقر الورى الفقير الى مولاه الغني عبد القادر بن السيد محمد سليم الكيلاني الشهير بالاسكندراني غفر الله له ولوالديه والجميع المسلمين امين توزع مجانا في محبة رسول الله صلى الله عليه وسلم طبع بمطبعة&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NA2ihD6-uq0C",
+      "etag": "bY0eNn2ycGs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NA2ihD6-uq0C",
+      "volumeInfo": {
+        "title": "علم اليقين فى الرد على المتنصر عماد الدين",
+        "authors": [
+          "الفاطمى، أحمد أفندى الشريف الحسنى"
+        ],
+        "publishedDate": "1893",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "NLI:24407-10"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 80,
+        "printType": "BOOK",
+        "categories": [
+          "Christian converts from Islam"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NA2ihD6-uq0C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NA2ihD6-uq0C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=NA2ihD6-uq0C&pg=PA74&dq=react&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=NA2ihD6-uq0C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=NA2ihD6-uq0C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=NA2ihD6-uq0C&rdid=book-NA2ihD6-uq0C&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.eg/books/download/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%8A%D9%82%D9%8A%D9%86_%D9%81%D9%89_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89.epub?id=NA2ihD6-uq0C&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NA2ihD6-uq0C&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eالرد\u003c/b\u003e فيا أيها المؤمنون قد جاءتكم \u003cb\u003eالرد\u003c/b\u003e فيا موعظة وبرهان فعضوا على هذا المؤلف بن واجد الاسنان منع الله المسلمين بطول حياة مؤلفه ورزقنا واياه التوفيق وأتحفنا بمحاسن تحفه علقه بقلمه وفاه به نقسمه قليل البضاعة فى الادب والمساعي أحد المالكي&nbsp;..."
+      }
+    }
+  ]
+}

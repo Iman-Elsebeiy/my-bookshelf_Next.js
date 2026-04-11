@@ -1,0 +1,10 @@
+interface Book {
+    volumeInfo: {
+      title: string;
+      imageLinks?: {
+        thumbnail?: string;
+      };
+      authors?: string[];
+    };
+
+}
