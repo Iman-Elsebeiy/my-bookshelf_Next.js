@@ -6,6 +6,7 @@ import { useAppDispatch, useAppSelector } from "../../store/slices/hooks";
 import { getBooks } from "../../store/slices/bookSlice";
 import { BookOpenIcon } from "@heroicons/react/24/outline";
 
+
 function Details() {
   const { id } = useParams();
   const dispatch = useAppDispatch();
@@ -20,11 +21,11 @@ function Details() {
   const book = list.find((b) => b.id === id);
 
   if (loading) return <p className="p-8">Loading...</p>;
+  
 
-  // إصلاح الـ return هنا ليعمل الكود بشكل صحيح
   if (!book && !loading) {
     return (
-      <div className="flex flex-col items-center justify-center mt-20 gap-2">    
+      <div className=" px-8 py-10 mx-30 my-20 flex flex-col items-center justify-center mt-20 gap-2">    
         <div className="bg-[#FAF9F6] p-3 rounded-full">
             <BookOpenIcon className="w-8 h-8 inline-block ml-1 text-gray-400" />
         </div>
@@ -34,7 +35,7 @@ function Details() {
   }
 
   return (
-    <div className="flex gap-8 mt-8 align-center justify-center">
+    <div className="px-8 py-10 mx-30 my-20 flex gap-8 align-center justify-center">
       
       {/* IMAGE - Left Side */}
       <div className="w-[50%] flex justify-center">
